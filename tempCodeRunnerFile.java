@@ -1,0 +1,2 @@
+        ob.calculateArea();
+        ob.calculatePeri();
